@@ -14,6 +14,7 @@ You should install VS too.
 After the install you can open the project:
 Just chose open with Editor 2021.3.44f1
 The project will be converted to this version and should start without any error.
+You dont see the rider, because the rider is not open source.( i barely use them)
 ![unity1](https://github.com/Landixus/VideoGPXRider/blob/main/Wiki/unity1.png)
 
 The Project is build ready, you can build and run it:
